@@ -27,3 +27,8 @@ Classes in the VisualU plugin can be categorized by three groups:
    - Visual defaults
         - [Anchors](https://razdvizh.github.io/VisualU/struct_f_visual_anchors.html)
         - [Margin](https://razdvizh.github.io/VisualU/struct_f_visual_margin.html)
+
+## What's next? ##
+
+Check [VisualU API documentation](https://razdvizh.github.io/VisualU/index.html).
+Check [Tutorials page](https://github.com/Razdvizh/VisualU/wiki/Tutorials) to get started with VisualU plugin.
