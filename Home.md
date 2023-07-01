@@ -33,6 +33,8 @@ Classes in the VisualU plugin can be categorized by three groups:
 Check [VisualU API documentation](https://razdvizh.github.io/VisualU/index.html).
 Check [Tutorials page](https://github.com/Razdvizh/VisualU/wiki/Tutorials) to get started with VisualU plugin.
 
+## Footnotes ##
+
 > 1. manage the game play and provide structure for a visual novel game.
 > 2. enhance appearance of visual novel and help assemble sprites.
 > 3. define the plugin and its settings together with useful methods and constants.
