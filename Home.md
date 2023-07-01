@@ -10,18 +10,18 @@ VisualU provides tangible API for building essential and most common parts of a 
 
 Classes in the VisualU plugin can be categorized by three groups:
 
-1. Formation classes<sub>[1](https://github.com/Razdvizh/VisualU/wiki/Tutorials)</sub>
+1. Formation classes<sup>[1](https://github.com/Razdvizh/VisualU/wiki/Tutorials)</sup>
    - [Visual Scene](https://razdvizh.github.io/VisualU/class_u_visual_scene.html)
    - [Scenario](https://razdvizh.github.io/VisualU/struct_f_scenario.html)
    - [Visual Sprite](https://razdvizh.github.io/VisualU/class_u_visual_sprite.html)
    - [Visual Choice](https://razdvizh.github.io/VisualU/class_u_visual_choice.html)
-2. Visual classes<sub>[2](https://github.com/Razdvizh/VisualU/wiki/Tutorials)</sub>
+2. Visual classes<sup>[2](https://github.com/Razdvizh/VisualU/wiki/Tutorials)</sup>
    - [Visual Image](https://razdvizh.github.io/VisualU/class_u_visual_image.html)
         - [Slate version](https://razdvizh.github.io/VisualU/class_s_visual_image.html)
    - [Visual Text Block](https://razdvizh.github.io/VisualU/class_u_visual_text_block.html)
    - [Visual Socket](https://razdvizh.github.io/VisualU/class_u_visual_socket.html)
         - [Slate version](https://razdvizh.github.io/VisualU/class_s_visual_socket.html)
-3. Utility classes<sub>[3](https://github.com/Razdvizh/VisualU/wiki/Tutorials)</sub>
+3. Utility classes<sup>[3](https://github.com/Razdvizh/VisualU/wiki/Tutorials)</sup>
    - [Module](https://razdvizh.github.io/VisualU/class_f_visual_u_module.html)
    - [VisualU Settings](https://razdvizh.github.io/VisualU/class_u_visual_u_settings.html)
    - Visual defaults
