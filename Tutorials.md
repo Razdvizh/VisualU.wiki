@@ -1,3 +1,5 @@
+All tutorials below assume that the VisualU plugin is already installed to the project or engine.
+
 1. [How to set default plugin settings during installation](https://github.com/Razdvizh/VisualU/wiki/How-to-set-default-plugin-settings-during-installation)
 2. [Setting up a Visual Scene](https://github.com/Razdvizh/VisualU/wiki/Setting-up-a-Visual-Scene)
 3. [How to create a Visual Sprite](https://github.com/Razdvizh/VisualU/wiki/How-to-create-a-Visual-Sprite)
