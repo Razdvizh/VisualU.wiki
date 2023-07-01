@@ -1,2 +1,3 @@
-1. Go to `VisualU/Config/`
-2. Move `DefaultPlugins.ini` to the `<your_project_dir>/Config/`
+1. Go to `<project_dir>/Plugins/VisualU/Config` folder.
+2. Copy file `DefaultPlugins.ini` to the `<project_dir>/Config/`
+3. If prompted, replace the file in the destination.
