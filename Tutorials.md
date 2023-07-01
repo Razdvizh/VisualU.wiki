@@ -1,5 +1,5 @@
-1. How to set default plugin settings during installation
-2. Setting up a Visual Scene
-3. How to create a Visual Sprite
-4. Creating basic scenario
-5. Assembling a tree of scenes
+1. [How to set default plugin settings during installation](https://github.com/Razdvizh/VisualU/wiki/How-to-set-default-plugin-settings-during-installation)
+2. [Setting up a Visual Scene](https://github.com/Razdvizh/VisualU/wiki/Setting-up-a-Visual-Scene)
+3. [How to create a Visual Sprite](https://github.com/Razdvizh/VisualU/wiki/How-to-create-a-Visual-Sprite)
+4. [Creating basic scenario](https://github.com/Razdvizh/VisualU/wiki/Creating-basic-scenario)
+5. [Assembling a tree of scenes](https://github.com/Razdvizh/VisualU/wiki/Assembling-a-tree-of-scenes)
