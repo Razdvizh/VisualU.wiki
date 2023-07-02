@@ -4,7 +4,7 @@
 
 ## Overview ##
 
-VisualU provides tangible API for building essential and most common parts of a visual novel game: scenes and their management, composition of sprites and advanced text interaction. However, VisualU lacks a lot of crucial features such as transitions between scenes, gallery of already seen visuals, etc. This is due to the plugin nature of the VisualU - implementation of features above would impose much stronger connection to the particular project than the plugin should have. That being said, the flexible organization of the plugin allows extensions such as the ones mentioned above, and brings no interference to the default Engine systems that you are likely to use when developing a visual novel: localization, widget composition, etc.
+VisualU provides tangible API for both C++ and Blueprints that develops essential and most common parts of a visual novel game: scenes and their management, composition of sprites and advanced text interaction. However, VisualU lacks a lot of crucial features such as transitions between scenes, gallery of already seen visuals, etc. This is due to the plugin nature of the VisualU - implementation of features above would impose much stronger connection to the particular project than the plugin should have. That being said, the flexible organization of the plugin allows extensions such as the ones mentioned above, and brings no interference to the default Engine systems that you are likely to use when developing a visual novel: localization, widget composition, etc.
 
 ### Classes ###
 
@@ -28,8 +28,11 @@ Classes in the VisualU plugin can be categorized by three groups:
         - [Anchors](https://razdvizh.github.io/VisualU/struct_f_visual_anchors.html)
         - [Margin](https://razdvizh.github.io/VisualU/struct_f_visual_margin.html)
 
-### Dependencies ###
+### Compatibility ###
 
+Engine version: 5.0.^
+
+VisualU is fully compatible with C++ and Blueprints.
 VisualU requires built-in-engine Paper2D plugin. Make sure to enable it before you install the VisualU.
 
 ## What's next? ##
