@@ -28,6 +28,10 @@ Classes in the VisualU plugin can be categorized by three groups:
         - [Anchors](https://razdvizh.github.io/VisualU/struct_f_visual_anchors.html)
         - [Margin](https://razdvizh.github.io/VisualU/struct_f_visual_margin.html)
 
+### Dependencies ###
+
+VisualU requires built-in-engine Paper2D plugin. Make sure to enable it before you install the VisualU.
+
 ## What's next? ##
 
 Check [VisualU API documentation](https://razdvizh.github.io/VisualU/index.html).
