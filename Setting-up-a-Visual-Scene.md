@@ -13,3 +13,7 @@ Visual scene can be constructed and added to the viewport as any other `UUserWid
 
 VisualU plugin and all of its classes are fully compatible with Blueprints. It is safe to create and use blueprint version of Visual Scene.
 **Important: do not add any widgets to the widget tree of the Visual Scene, whether it is a C++ or a blueprint class.** Besides that exception, any other features such as event graph or variables would work as intended.
+
+## Requirements ##
+
+Once constructed, Visual Scene requires [First Data Table](https://razdvizh.github.io/VisualU/class_u_visual_u_settings.html#a8cdc1e64076400180b071bf18baa8d1f) to be set and filled with at least one [scenario](https://razdvizh.github.io/VisualU/struct_f_scenario.html), otherwise an assertion will be triggered.
