@@ -22,7 +22,7 @@ Now the widget itself can be assembled. There is no limitations here - sprite co
 
 ### Configuration ### 
 
-Visual Images must be left as-is because their content would be applied dynamically through Visual Scene. That being said, it is fine to test different flipbooks as long as they will be eventually removed.
+Visual Images must be left as-is because their content will be applied dynamically through Visual Scene. That being said, it is fine to test different flipbooks as long as they will be eventually removed.
 
 > Visual Socket
 
