@@ -1,6 +1,6 @@
 # Introduction #
 
-Visual Scene must be treated as any other `UUserWidget` with one important exception. This tutorial will show instantiation and possible forms of the Visual Scene
+Visual Scene must be treated as any other `UUserWidget` with one important exception. This tutorial will show instantiation and possible forms of the Visual Scene.
 
 ## Instantiation ##
 
