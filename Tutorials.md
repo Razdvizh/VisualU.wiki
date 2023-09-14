@@ -4,4 +4,3 @@ All tutorials below assume that the VisualU plugin is already installed to the p
 2. [Setting up a Visual Scene](https://github.com/Razdvizh/VisualU/wiki/Setting-up-a-Visual-Scene)
 3. [How to create a Visual Sprite](https://github.com/Razdvizh/VisualU/wiki/How-to-create-a-Visual-Sprite)
 4. [Creating basic scenario](https://github.com/Razdvizh/VisualU/wiki/Creating-basic-scenario)
-5. [Assembling a tree of scenes](https://github.com/Razdvizh/VisualU/wiki/Assembling-a-tree-of-scenes)
