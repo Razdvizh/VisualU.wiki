@@ -18,7 +18,7 @@ Scenario has structure called `FBackground` for the background flipbook itself a
 With everything ready, transition can be started by calling `TransitionToNextScene`. Make sure to check that current scenario has transition material set Here is an example setup for Visual Scene blueprint:
 > ![image](https://github.com/Razdvizh/VisualU/assets/114196034/6fae035d-e887-4a82-83bd-2a4a36c74e27)
 ### After transition
-That's it! Code above is sufficient and doesn't need any cleanup or reset
+That's it! Code above is sufficient and doesn't require any cleanup or reset
 
 <!-- ADD CONTENT -->
 
