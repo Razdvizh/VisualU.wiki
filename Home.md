@@ -6,6 +6,11 @@
 
 VisualU provides tangible API for both C++ and Blueprints that develops essential and most common parts of a visual novel game: scenes and their management, composition of sprites and advanced text interaction. However, VisualU lacks a lot of crucial features such as transitions between scenes, gallery of already seen visuals, etc. This is due to the plugin nature of the VisualU - implementation of features above would impose much stronger connection to the particular project than the plugin should have. That being said, the flexible organization of the plugin allows extensions such as the ones mentioned above, and brings no interference to the default Engine systems that you are likely to use when developing a visual novel: localization, widget composition, etc.
 
+### Compatibility ###
+
+It is planned that VisualU will be developed for the current latest version of Unreal Engine 5 and Unreal Engine 4.27.^
+Plugin lacks support of networking environment, which due to the UI nature of VisualU, shouldn't be challenging to implement.
+
 ### Classes ###
 
 Classes in the VisualU plugin can be categorized by three groups:
