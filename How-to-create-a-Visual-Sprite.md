@@ -1,6 +1,6 @@
 # Introduction #
 
-This tutorial will show process of creation and all aspects of the Visual Sprite. Visual Sprite, as its name hints, represents a sprite of a visual novel game. The most common example would be a character, but it can be anything that appears on the screen: interactable object, visual enhancement, etc. Applications of Visual Sprite are limited to the applications of User Widget. 
+This tutorial will explain all aspects and process of creation of the Visual Sprite. Visual Sprite, as its name hints, represents a 2D object (widget) described by scenario and visualized by Visual Renderer. The most common example would be a character, but it can be anything that appears on the screen: interactable object, visual enhancement, etc. Applications of Visual Sprite are limited to the applications of User Widget. 
 
 ## Setup ##
 
@@ -22,7 +22,7 @@ Now the widget itself can be assembled. There is no limitations here - sprite co
 
 ### Configuration ### 
 
-Visual Images must be left as-is because their content will be applied dynamically through Visual Scene. That being said, it is fine to test different flipbooks as long as they will be eventually removed.
+Visual Images should be left as-is because their content will be overridden dynamically as described in the hosting scenario. That being said, it is fine to set different values for testing purposes.
 
 > Visual Socket
 
