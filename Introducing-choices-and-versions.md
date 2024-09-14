@@ -5,7 +5,7 @@ This tutorial will show basic example of path choice and will explain scenario v
 > <img width="581" alt="Tree_structure" src="https://github.com/user-attachments/assets/b63e3b54-0484-4de7-9542-1609e26f9b3f">
 
 ## Setup ##
-It is presumed that visual controller and scenario switching is already up. If not, check [tutorial on how to set it up[(https://github.com/Razdvizh/VisualU/wiki/Setting-up-a-Visual-Controller). 
+It is presumed that visual controller and scenario switching is already up. If not, check [tutorial on how to set it up](https://github.com/Razdvizh/VisualU/wiki/Setting-up-a-Visual-Controller). 
 
 ### Data tables ###
 First, create three data tables. First data table will be the starting one and it will also introduce choices. Second data table will be the first choice. Accordingly, third data table will be the second choice. Make sure to add some scenarios to them, too.
