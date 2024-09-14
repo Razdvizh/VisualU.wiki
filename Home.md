@@ -4,7 +4,9 @@
 
 ## Overview ##
 
-VisualU provides tangible API for both C++ and Blueprints that brings essential and most common parts of a visual novel narrative: scenes and their management, narrative flow control and composition of sprites. However, VisualU lacks a lot of crucial features such as gallery of already seen visuals, scene log, etc. This is due to the fact that VisualU isn't a visual novel framework. Plugin aims to integrate **narrative** style of visual novels to any kind of project. That being said, the flexible organization of the plugin gives room for features mentioned above, and brings no interference to the default Engine systems that you are likely to use when developing a visual novel game: localization, widget composition, etc. 
+VisualU provides tangible API for both C++ and Blueprints that brings essential and most common parts of a visual novel narrative: scenes and their management, narrative flow control and composition of sprites. However, VisualU lacks a lot of crucial features such as gallery of already seen visuals, scene log, etc. This is due to the fact that VisualU isn't a visual novel framework. Plugin aims to integrate **narrative** style of visual novels to any kind of project. That being said, the flexible organization of the plugin gives room for features mentioned above, and brings no interference to the default Engine systems that you are likely to use when developing a visual novel game: localization, widget composition, etc.
+
+All artwork (with exception of technical images) is AI generated.
 
 ### Classes ###
 
