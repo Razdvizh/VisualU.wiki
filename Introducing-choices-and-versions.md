@@ -30,13 +30,11 @@ Open the first data table and select any scenario in it. Then, add newly created
 Choice is ready to go! Test it in runtime and check [gameplay debugger](https://github.com/Razdvizh/VisualU/wiki/Gameplay-debugger) to see what happens internally.
 
 ## Visual versioning ##
-[Visual versioning subsystem](https://razdvizh.github.io/VisualU/class_u_visual_versioning_subsystem.html) makes it possible to alter scenarios of a data table in runtime. Right now, this system is limited by two factors: altered data table will be chosen immediately after version is applied, which leads to all limitations of [RequestNode](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a3e1471d14ceb3108c7832a4c1ae7a1c0) function.
-Check this modified choice sprite modified to alter one of the choices:
-> ![image](https://github.com/user-attachments/assets/70fff0f6-f6b3-4d9d-ba43-98a76db2a609)
+[Visual versioning subsystem](https://razdvizh.github.io/VisualU/class_u_visual_versioning_subsystem.html) makes it possible to alter scenarios of a data table in runtime. ~~Right now, this system is limited by two factors: altered data table will be chosen immediately after version is applied, which leads to all limitations of [RequestNode](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a3e1471d14ceb3108c7832a4c1ae7a1c0) function.~~
+Check this modified choice sprite that alters and afterwards chooses a node:
+> ![image](![image](https://github.com/user-attachments/assets/eb4a31a5-35bf-4984-9ee9-f7c25692d9a7))
 
-> ![image](https://github.com/user-attachments/assets/27b03b2c-d72d-4f96-910e-6927ddac844d)
-
-Improved visual versioning is planned to be developed in the future.
+~~Improved visual versioning is planned to be developed in the future.~~
 
 
 
