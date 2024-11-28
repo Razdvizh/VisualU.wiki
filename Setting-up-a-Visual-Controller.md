@@ -9,8 +9,8 @@ Visual controller is a `UObject` which outer must be `APlayerController`. It can
 ## Working with controller ##
 
 Below is the list of common functions that are used to operate on visual controller:
-- [Visualize](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a06472225b2f37f0075cb7eaa5fe4e3b8) 
-  setups a renderer to display scenario data and see the effect of visual controller operations.
+- [VisualizeToScreen](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#af51339139fe620c44248bb699e0aca12) 
+  displays renderer on the screen with visualized data of the current scenario. Alternatively, renderer can be visualized to [widget component.](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a527c78c99a1031647e0253b42bd3088e)
 - Request [next](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a4aaaeac531eac3f43758068a1466f6fa)/[previous](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a2ff83c6c5a2be08d8e60e9bb44b4f5f0) scene
 - Request [fast](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a73f18a387ab3a353edf5d9f21efc20e1)/[auto](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#ad16598d1d1773f06888deed777bd8cb3) move
   enables visual controller modes that are commonly found in visual novels. Auto and fast move modes can be cancelled using corresponding functions.
