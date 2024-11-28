@@ -19,4 +19,4 @@ Below is the list of common functions that are used to operate on visual control
 - Request [fast](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a73f18a387ab3a353edf5d9f21efc20e1)/[auto](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#ad16598d1d1773f06888deed777bd8cb3) move
   enables visual controller modes that are commonly found in visual novels. Auto and fast move modes can be cancelled using corresponding functions.
 - [Request scenario](https://razdvizh.github.io/VisualU/class_u_visual_controller.html#a2e543b6dfa6f2a1576160df04e4da292)
-  requests previously "seen" scene. It work even when the scene is located in other data table. However, such scene request can succeed only on past scenes/nodes
+  requests previously "seen" scene. It works even when the scene is located in other data table. However, such scene request can succeed only on past scenes/nodes.
