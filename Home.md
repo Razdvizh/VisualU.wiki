@@ -32,12 +32,12 @@ Classes in the VisualU plugin can be categorized by three groups:
 
 ### Compatibility ###
 
-Engine version: 5.3.^ - 5.5.^
+Engine version: 5.5.^ - 5.7.^
 
 VisualU is fully compatible with C++ and Blueprints.
 VisualU requires built-in-engine Paper2D plugin. Make sure to enable it before you install the VisualU.
 
-Currently, Unreal Engine 5.3, 5.4 and 5.5 are is supported, although not much work is required to make the plugin compatible with other
+Currently, Unreal Engine 5.5, 5.6 and 5.7 are is supported, although not much work is required to make the plugin compatible with other
 versions of Unreal Engine 5.
 
 Plugin lacks replication and networking support, which due to the UI nature of VisualU, shouldn't be challenging to implement.
